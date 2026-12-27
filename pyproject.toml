@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appstore-ppp"
+version = "0.1.0"
+description = "Purchasing Power Parity (PPP) pricing sync CLI for App Store Connect subscriptions and in-app purchases."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Anton Bredykhin"},
+]
+keywords = [
+    "app-store-connect",
+    "ppp",
+    "purchasing-power-parity",
+    "pricing",
+    "ios",
+    "subscriptions",
+    "iap",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Build Tools",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/abredykhin/appstore-ppp"
+Repository = "https://github.com/abredykhin/appstore-ppp"
+Issues = "https://github.com/abredykhin/appstore-ppp/issues"
+
+[project.scripts]
+appstore-ppp = "appstore_ppp.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+appstore_ppp = ["*.json"]

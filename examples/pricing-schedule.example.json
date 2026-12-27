@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "baseTerritory": "USA",
+  "useDefaultPresets": true,
+  "territories": {
+    "THA": {
+      "pinnedPrices": {
+        "subscription:5.99": 99.0
+      }
+    }
+  },
+  "products": [
+    {
+      "app": "example-app",
+      "name": "Pro Annual",
+      "kind": "subscription",
+      "appId": "6400000001",
+      "ascId": "6400000101",
+      "productId": "com.example.app.pro.annual",
+      "period": "ONE_YEAR",
+      "basePrice": "5.99"
+    },
+    {
+      "app": "example-app",
+      "name": "Pro Lifetime",
+      "kind": "iap",
+      "appId": "6400000001",
+      "ascId": "6400000201",
+      "productId": "com.example.app.pro.lifetime",
+      "basePrice": "12.99"
+    }
+  ]
+}

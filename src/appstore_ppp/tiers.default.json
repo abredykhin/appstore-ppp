@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "baseTerritory": "USA",
+  "tiers": {
+    "tier1": {
+      "label": "Tier 1 (Apple Equalized)",
+      "multiplier": 1.0,
+      "mode": "apple_equalized",
+      "notes": "All non-PPP storefronts remain on Apple automatic equalization from the base territory."
+    },
+    "tier2": {
+      "label": "Tier 2 (~35% off)",
+      "multiplier": 0.65,
+      "mode": "manual_ppp",
+      "territories": ["POL", "MEX", "BRA", "MYS", "CHL", "COL", "ZAF", "ROU", "PER", "HUN"]
+    },
+    "tier3": {
+      "label": "Tier 3 (~50% off)",
+      "multiplier": 0.5,
+      "mode": "manual_ppp",
+      "territories": ["IND", "TUR", "IDN", "THA", "VNM", "PHL", "EGY", "PAK", "UKR", "ARG"]
+    }
+  },
+  "territories": {
+    "POL": {
+      "name": "Poland",
+      "currency": "PLN",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 5.0, "offset": -0.01, "maxDrift": 0.08},
+        {"step": 1.0, "offset": -0.01, "maxDrift": 0.08}
+      ]
+    },
+    "MEX": {
+      "name": "Mexico",
+      "currency": "MXN",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 10.0, "offset": -1.0, "maxDrift": 0.09}
+      ]
+    },
+    "BRA": {
+      "name": "Brazil",
+      "currency": "BRL",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 5.0, "offset": -0.1, "maxDrift": 0.09},
+        {"step": 1.0, "offset": -0.1, "maxDrift": 0.09}
+      ]
+    },
+    "MYS": {
+      "name": "Malaysia",
+      "currency": "MYR",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 5.0, "offset": -0.1, "maxDrift": 0.09},
+        {"step": 1.0, "offset": -0.1, "maxDrift": 0.09}
+      ]
+    },
+    "CHL": {
+      "name": "Chile",
+      "currency": "CLP",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 500.0, "offset": -10.0, "maxDrift": 0.09},
+        {"step": 100.0, "offset": -10.0, "maxDrift": 0.09}
+      ]
+    },
+    "COL": {
+      "name": "Colombia",
+      "currency": "COP",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 5000.0, "offset": -100.0, "maxDrift": 0.09},
+        {"step": 1000.0, "offset": -100.0, "maxDrift": 0.09}
+      ]
+    },
+    "ZAF": {
+      "name": "South Africa",
+      "currency": "ZAR",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 10.0, "offset": -0.01, "maxDrift": 0.09},
+        {"step": 5.0, "offset": -0.01, "maxDrift": 0.09}
+      ]
+    },
+    "ROU": {
+      "name": "Romania",
+      "currency": "RON",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 5.0, "offset": -0.01, "maxDrift": 0.08},
+        {"step": 1.0, "offset": -0.01, "maxDrift": 0.08}
+      ]
+    },
+    "PER": {
+      "name": "Peru",
+      "currency": "PEN",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 5.0, "offset": -0.1, "maxDrift": 0.09},
+        {"step": 1.0, "offset": -0.1, "maxDrift": 0.09}
+      ]
+    },
+    "HUN": {
+      "name": "Hungary",
+      "currency": "HUF",
+      "tier": "tier2",
+      "snapRules": [
+        {"step": 500.0, "offset": -10.0, "maxDrift": 0.09},
+        {"step": 100.0, "offset": -10.0, "maxDrift": 0.09}
+      ]
+    },
+    "IND": {
+      "name": "India",
+      "currency": "INR",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 50.0, "offset": -1.0, "maxDrift": 0.09},
+        {"step": 10.0, "offset": -1.0, "maxDrift": 0.09}
+      ]
+    },
+    "TUR": {
+      "name": "Turkey",
+      "currency": "TRY",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 50.0, "offset": -0.01, "maxDrift": 0.09},
+        {"step": 10.0, "offset": -0.01, "maxDrift": 0.09}
+      ]
+    },
+    "IDN": {
+      "name": "Indonesia",
+      "currency": "IDR",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 10000.0, "offset": -1000.0, "maxDrift": 0.09},
+        {"step": 5000.0, "offset": -1000.0, "maxDrift": 0.09}
+      ]
+    },
+    "THA": {
+      "name": "Thailand",
+      "currency": "THB",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 10.0, "offset": -1.0, "maxDrift": 0.09}
+      ]
+    },
+    "VNM": {
+      "name": "Vietnam",
+      "currency": "VND",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 10000.0, "offset": -1000.0, "maxDrift": 0.09}
+      ]
+    },
+    "PHL": {
+      "name": "Philippines",
+      "currency": "PHP",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 50.0, "offset": -1.0, "maxDrift": 0.09},
+        {"step": 10.0, "offset": -1.0, "maxDrift": 0.09}
+      ]
+    },
+    "EGY": {
+      "name": "Egypt",
+      "currency": "EGP",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 50.0, "offset": -0.01, "maxDrift": 0.09},
+        {"step": 10.0, "offset": -0.01, "maxDrift": 0.09}
+      ]
+    },
+    "PAK": {
+      "name": "Pakistan",
+      "currency": "PKR",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 100.0, "offset": 0.0, "maxDrift": 0.04},
+        {"step": 50.0, "offset": 0.0, "maxDrift": 0.09}
+      ]
+    },
+    "UKR": {
+      "name": "Ukraine",
+      "currency": "USD",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 0.5, "offset": -0.01, "maxDrift": 0.09}
+      ]
+    },
+    "ARG": {
+      "name": "Argentina",
+      "currency": "USD",
+      "tier": "tier3",
+      "snapRules": [
+        {"step": 0.5, "offset": -0.01, "maxDrift": 0.09}
+      ]
+    }
+  }
+}
