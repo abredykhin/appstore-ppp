@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "baseTerritory": "USA",
+  "useDefaultPresets": true,
+  "products": [
+    {
+      "app": "starter-app",
+      "name": "Pro Annual",
+      "kind": "subscription",
+      "appId": "6400000010",
+      "ascId": "6400000110",
+      "productId": "com.example.starter.pro.annual",
+      "period": "ONE_YEAR",
+      "basePrice": "9.99"
+    },
+    {
+      "app": "starter-app",
+      "name": "Pro Lifetime",
+      "kind": "iap",
+      "appId": "6400000010",
+      "ascId": "6400000210",
+      "productId": "com.example.starter.pro.lifetime",
+      "basePrice": "24.99"
+    }
+  ]
+}
